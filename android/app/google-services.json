@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "973648699312",
+    "project_id": "rt-interestx",
+    "storage_bucket": "rt-interestx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973648699312:android:42e6805cd37ddcdba68075",
+        "android_client_info": {
+          "package_name": "com.example.smart_interestx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFuYeBIbeewCTCx8FNq43KTWjE5QiF8co"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
